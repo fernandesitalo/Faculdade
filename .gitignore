@@ -1,0 +1,23 @@
+# Build outputs & Qt / MPLAB
+build/
+dist/
+build-*/
+*.pro.user*
+*.autosave
+*.o
+*.out
+*.exe
+*.class
+*.pyc
+__pycache__/
+
+# IDEs / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+*.lic
